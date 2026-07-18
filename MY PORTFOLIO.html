@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>PORTFOLIO</title>
+</head>
+<body>
+   <header>
+    <style>
+        body {
+            font-family:Poppins,Cormorant Garamond ;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f8f3f4;
+            padding: 30px;
+            text-align: center;
+        }
+        nav h1 {
+            color: rgb(76, 28, 71);
+            font-size: 70px;
+        }
+    </style>
+       <nav>
+         <h1 style="color: rgb(102, 9, 93);">MY PORTFOLIO</h1>
+       </nav>
+
+   </header>
+
+   <main><style>
+    main {
+        padding: 20px;
+        text-align: center;
+      background-color: cadetblue;
+      @media (max-width: 768px) 
+
+}
+    </style>
+
+   <div>
+    <p style="color: #280a14;padding: 30px;font-size: 60px;">Welcome to my portfolio!</p>
+   
+    <a href="#about"><button>ABOUT ME</button></a>   <a href="#skills"><button>MY SKILLS</button></a>   <a href="#projects"><button>MY PROJECTS</button></a>  <a href="#contact"><button>CONTACT ME</button></a></div>
+   <style>
+    
+    <p {
+        font-size: 100px;
+        color: rgb(24, 168, 200);
+       }
+    button {
+        background-color: #412a8e;
+        color: rgb(0, 0, 0);
+        border: none;
+        padding: 10px 20px;
+        margin: 10px;
+        cursor: pointer;
+        text-align: center;
+    }
+    button:hover {
+        background-color: #b70a1e;
+         
+    }
+      
+    </style>
+<section id="about">
+   <div><h1 style="color: #280a14;">ABOUT ME</h1>
+    <img src="IMG_20260629_061015.png" alt="My Image" width="200" height="200">
+    <p>I'm DHANUSH </p>
+    <p> I am a web developer with a passion for creating beautiful and functional websites.</p>
+    <P>I am currently pursuing my B.Tech in <em>GD GOENKA UNIVERSITY</em> computer science engineering(AI & DS) </P>
+    <P>I completed my intermediate with 92% in <em>SRI NALANDHA JUNIOR COLLEGE,KOTHAGUDEM,TELANGANA</em></P>
+    <p>My schooling with 83% in <em>SR DIGI SCHOOL,KOTHAGUDEM,TELANGANA</em></p>
+<p>And I am always eager to learn new technologies and improve my skills.</p></div>
+   <style>
+    #about {
+        background-color: #5d9ea7;
+        padding: 20px;
+        text-align: center;
+    }
+    #about img {
+        border-radius: 50%;
+        margin-bottom: 20px;
+    }
+    #about p {
+        font-size: 18px;
+        color: rgb(77, 4, 4);
+    }
+    </style>
+</section>
+
+
+    <section id="skills">
+       <div><h1 style="color: #270551;">MY SKILLS</h1>
+        <ul>
+            <li>1.HTML</li>
+            <li>2.CSS</li>
+            <li>3.JavaScript</li>
+            <li>4.Python</li>
+    </ul><style>
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            font-size: 20px;
+            color: rgb(77, 4, 4);
+        }   </style></div>
+    </section>
+
+     <section id="projects">
+    <div><h1 style="color: #270551;">MY PROJECTS</h1>
+    <P>I HAVE CREATED  </P>
+    <table border="1">
+        <tr>
+            <th>PROJECT NAME</th>
+            <th>DESCRIPTION</th>
+        </tr>
+        <tr>
+            <td><a href="https://1drv.ms/f/c/a42b2cde39bb5599/IgAiwhcbeRhYS4gqtvYUPMmbAcA30FuNthrw1MPOvRoqJ6I?e=yA8Ct0">Visit JARVIS</a></td>
+            <td>An AI-powered virtual assistant that can help you with various tasks.</td>
+        </tr>
+        <tr>
+            <td><a href="https://1drv.ms/u/c/a42b2cde39bb5599/IQABjre5UbRTRZtcv21j3AYrAS3BPKO7B8A29vb7_fSTqz4?e=mzIsG0">Visit CALCULATOR</a></td>
+            <td>A simple web-based calculator that can perform basic arithmetic operations.</td>
+        </tr>
+        <tr>
+            <td><a href="https://1drv.ms/u/c/a42b2cde39bb5599/IQB5tmhMcuT4T47tcQduJddXAU7hpc26kwR-LM9Mym_eTPY?e=EXPuVe">Visit ROCK PAPER SCISSORS</a></td>
+            <td>A simple web-based game that allows you to play against the computer.</td>
+        </tr>
+    </table>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #450cca;
+        }
+        td a {
+            color: #270551;
+            text-decoration: none;
+        }</style></div>
+    </section>
+    
+   
+    
+    <section id="contact">
+    <div><h1 style="color: #270551;">CONTACT ME</h1>
+    <form action="submit_form.php" method="post">
+      
+       <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your name"><br>
+        <label for = "email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your email"><br>
+       
+        <label for ="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number"><br>
+        <b>Choose your Gender:</b><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" required>  
+        <label for="female">Female</label><br> 
+        <b><label for ="bio">Bio(up to 200 characters):</label></b><br>
+        <input type="text" id="bio" name="bio" maxlength="200" placeholder="Enter your bio"><br>
+        <button type="submit">Submit</button></form> </div></form>
+        <style>
+            form {
+                max-width: 400px;
+                margin: 0 auto;
+                text-align: center;
+            }
+            label {
+                display: block;
+                margin-bottom: 5px;
+            }
+            input[type="text"],
+            input[type="email"],
+           
+            input[type="tel"] {
+                width: 100%;
+                padding: 8px;
+                margin-bottom: 10px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            button {
+                background-color: #270551;
+                color: #fff;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #b70a1e;
+            }</style></div>
+    </section>
+
+   </main>
+
+
+   <footer>
+
+   <section id="social-media">
+    <h2>Follow me on social media:</h2>
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    <ul>
+        <li><a href="https://www.instagram.com/__dhanush_yadav_07__">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/dhanush-mandala-27739840b/">LinkedIn</a></li>
+   </section><style>
+    footer {
+        background-color: #e7e2e2;
+        padding: 10px;
+        text-align: center;
+    }
+    footer h2 {
+        color: rgb(92, 16, 232);
+    }
+    footer p {
+        color: rgb(90, 31, 153);
+    }
+    footer ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    footer li {
+        display: inline-block;
+        margin-right: 10px;
+    }
+    footer a {
+        color: rgb(59, 33, 192);
+        text-decoration: none;
+    }</style>
+    </footer>
+
+
+</body>
+</html>
